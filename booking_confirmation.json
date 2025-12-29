@@ -1,0 +1,9 @@
+{
+  "pnr": "POC-A6D3C906",
+  "status": "CONFIRMED (SIMULATED)",
+  "flight_id": "6E-812",
+  "passenger_name": "John Doe",
+  "email": "john.doe@example.com",
+  "timestamp_utc": "2025-12-28T18:08:02.390037+00:00",
+  "disclaimer": "Demo only: no real booking/payment executed."
+}
